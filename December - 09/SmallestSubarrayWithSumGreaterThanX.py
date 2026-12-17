@@ -7,7 +7,7 @@ subsum = 0
 while right < len(arr):
     subsum += arr[right]
     while subsum > x:
-        minmum.append(right - left + 1)
+        minimum.append(right - left + 1)
         subsum -= arr[left]
         left += 1
     right += 1
